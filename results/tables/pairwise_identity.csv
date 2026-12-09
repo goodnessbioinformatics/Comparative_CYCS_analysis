@@ -1,0 +1,8 @@
+Species,Human,Chimpanzee,Rhesus macaque,House mouse,Norway rat,Chicken,Zebrafish
+Human, 100,100,99.05,91.43,91.43,87.62,84.62
+Chimpanzee,100,100,99.05,91.43,91.43,87.62,84.62
+Rhesus macaque,99.05,99.05,100,92.38,92.38,88.57,84.62
+House mouse,91.43,91.43,92.38,100,100,92.38,91.35
+Norway rat,91.43,91.43,92.38,100,100,92.38,91.35
+Chicken,87.62,87.62,88.57,92.38,92.38,100,89.42
+Zebrafish,84.62,84.62,84.62,91.35,91.35,89.42,100

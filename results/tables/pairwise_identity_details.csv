@@ -1,0 +1,22 @@
+Species 1,Species 2,Identical positions,Compared positions,Differences,Pairwise identity (%)
+Zebrafish,Chimpanzee,88,104,16,84.62
+Zebrafish,Human,88,104,16,84.62
+Zebrafish,Rhesus macaque,88,104,16,84.62
+Zebrafish,Chicken,93,104,11,89.42
+Zebrafish,House mouse,95,104,9,91.35
+Zebrafish,Norway rat,95,104,9,91.35
+Chimpanzee,Human,105,105,0,100.0
+Chimpanzee,Rhesus macaque,104,105,1,99.05
+Chimpanzee,Chicken,92,105,13,87.62
+Chimpanzee,House mouse,96,105,9,91.43
+Chimpanzee,Norway rat,96,105,9,91.43
+Human,Rhesus macaque,104,105,1,99.05
+Human,Chicken,92,105,13,87.62
+Human,House mouse,96,105,9,91.43
+Human,Norway rat,96,105,9,91.43
+Rhesus macaque,Chicken,93,105,12,88.57
+Rhesus macaque,House mouse,97,105,8,92.38
+Rhesus macaque,Norway rat,97,105,8,92.38
+Chicken,House mouse,97,105,8,92.38
+Chicken,Norway rat,97,105,8,92.38
+House mouse,Norway rat,105,105,0,100.0
